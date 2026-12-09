@@ -13,15 +13,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "posts/上课笔记/26下/网络互联安全技术/2026.12.7.md",
+                "file": "posts/上课笔记/26下/网络分析/14第十四周课.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026.12.7"
+              "title": "14第十四周课"
+            }
+          },
+          {
+            "id": "c9c2ef05378d0357",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/Users/hyouka/Desktop/2026上信校/下半年/网络分析/all/week14_ftp/学生实操文档-无答案版.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "学生实操文档-无答案版"
+            }
+          },
+          {
+            "id": "2ae74a2cb401ca22",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "posts/上课笔记/26下/网络互联安全技术/2026.12.9.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026.12.9"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -189,10 +218,15 @@
       "bases:新建数据库": false
     }
   },
-  "active": "db4afed5f8e9b55b",
+  "active": "2ae74a2cb401ca22",
   "lastOpenFiles": [
-    "posts/上课笔记/26下/网络互联安全技术/2026.12.2.md",
+    "file:/Users/hyouka/Desktop/2026上信校/下半年/网络分析/all/week14_ftp/学生实操文档-含答案版.md",
+    "posts/上课笔记/26下/网络互联安全技术/2026.12.9.md",
+    "posts/上课笔记/26下/网络分析/14第十四周课.md",
+    "file:/Users/hyouka/Desktop/2026上信校/下半年/网络分析/all/week14_ftp/学生实操文档-无答案版.md",
+    "file:/Users/hyouka/Desktop/2026上信校/下半年/网络分析/all/week14_ftp/讲义.md",
     "posts/上课笔记/26下/网络互联安全技术/2026.12.7.md",
+    "posts/上课笔记/26下/网络互联安全技术/2026.12.2.md",
     "posts/上课笔记/26下/网络互联安全技术/2026.11.30.md",
     "posts/上课笔记/26下/网络互联安全技术/2026.11.4.md",
     "posts/上课笔记/26下/网络互联安全技术/2026.11.9.md",
@@ -213,11 +247,6 @@
     "posts/上课笔记/26下/Linux安全加固/SSH服务的安全配置.md",
     "posts/上课笔记/26下/Linux安全加固/Linux日志分析.md",
     "posts/上课笔记/26下/网络分析/13第十三周课.md",
-    "posts/上课笔记/26下/网络分析/12第十二周课.md",
-    "file:/Users/hyouka/Desktop/2026上信校/下半年/网络分析/all/week12_http/讲义.md",
-    "posts/上课笔记/26下/网络分析/9第九周课.md",
-    "posts/上课笔记/26下/网络分析/11第十一周课.md",
-    "posts/上课笔记/26下/网络分析/10第十周课.md",
     "图片/Pasted image 20261107101417.png",
     "图片/Pasted image 20261108210540.png",
     "图片/Pasted image 20261108210054.png",
