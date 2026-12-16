@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "posts/上课笔记/26下/网络互联安全技术/2026.9.14.md",
-                "mode": "preview",
+                "file": "posts/上课笔记/26下/网络互联安全技术/2026.12.14.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026.9.14"
+              "title": "2026.12.14"
             }
           }
         ]
@@ -191,6 +191,8 @@
   },
   "active": "0bca3febb4f812a7",
   "lastOpenFiles": [
+    "posts/上课笔记/26下/网络互联安全技术/2026.12.9-14.md",
+    "posts/上课笔记/26下/网络互联安全技术/2026.9.14.md",
     "posts/上课笔记/26下/网络分析/15第十五周课.md",
     "posts/上课笔记/26下/网络互联安全技术/2026.12.14.md",
     "file:/Users/hyouka/Desktop/2026上信校/下半年/网络分析/all/week15_telnet/讲义.md",
@@ -214,10 +216,8 @@
     "posts/上课笔记/26下/渗透测试/vsFTPd.md",
     "posts/上课笔记/26下/渗透测试/SQLmap.md",
     "posts/上课笔记/26下/渗透测试/主机扫描.md",
-    "posts/上课笔记/26下/网络互联安全技术/2026.12.9-14.md",
     "2026-12-09.md",
     "Pasted image 20261214130030.png",
-    "posts/上课笔记/26下/Linux安全加固/VeraCrypt.md",
     "posts/上课笔记/26下/Linux安全加固/未命名",
     "posts/上课笔记/26下/渗透测试/未命名",
     "图片/Pasted image 20261107101417.png",
