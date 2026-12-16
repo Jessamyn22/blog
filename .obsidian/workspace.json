@@ -8,35 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "db4afed5f8e9b55b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "posts/上课笔记/26下/网络分析/14第十四周课.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "14第十四周课"
-            }
-          },
-          {
-            "id": "c9c2ef05378d0357",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/Users/hyouka/Desktop/2026上信校/下半年/网络分析/all/week14_ftp/学生实操文档-无答案版.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "学生实操文档-无答案版"
-            }
-          },
-          {
-            "id": "2ae74a2cb401ca22",
+            "id": "0bca3febb4f812a7",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -48,23 +20,8 @@
               "icon": "lucide-file",
               "title": "2026.9.14"
             }
-          },
-          {
-            "id": "d2b1bc78b4685d50",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "posts/上课笔记/26下/渗透测试/vulnhub - potato suncsr.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "vulnhub - potato suncsr"
-            }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -232,11 +189,13 @@
       "bases:新建数据库": false
     }
   },
-  "active": "d2b1bc78b4685d50",
+  "active": "0bca3febb4f812a7",
   "lastOpenFiles": [
-    "posts/上课笔记/26下/渗透测试/Dirty COW.md",
-    "posts/上课笔记/26下/渗透测试/vulnhub - potato suncsr.md",
+    "posts/上课笔记/26下/网络分析/15第十五周课.md",
     "posts/上课笔记/26下/网络互联安全技术/2026.12.14.md",
+    "file:/Users/hyouka/Desktop/2026上信校/下半年/网络分析/all/week15_telnet/讲义.md",
+    "posts/上课笔记/26下/渗透测试/vulnhub - potato suncsr.md",
+    "posts/上课笔记/26下/渗透测试/Dirty COW.md",
     "posts/上课笔记/26下/渗透测试/MS08-067.md",
     "posts/上课笔记/26下/渗透测试/Linux 凭据提取与离线破解（passwd + shadow + unshadow + John）.md",
     "posts/上课笔记/26下/渗透测试/Crunch 字典.md",
@@ -259,8 +218,6 @@
     "2026-12-09.md",
     "Pasted image 20261214130030.png",
     "posts/上课笔记/26下/Linux安全加固/VeraCrypt.md",
-    "posts/上课笔记/26下/Linux安全加固/SSH服务的安全配置.md",
-    "posts/上课笔记/26下/Linux安全加固/SSH-KeyGen.md",
     "posts/上课笔记/26下/Linux安全加固/未命名",
     "posts/上课笔记/26下/渗透测试/未命名",
     "图片/Pasted image 20261107101417.png",
