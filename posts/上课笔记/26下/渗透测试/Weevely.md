@@ -1,4 +1,10 @@
-
+---
+title: Weevely 复习笔记
+published: 2026-12-15
+category: 渗透测试
+tags:
+  - 上课
+---
 **Weevely 复习笔记**
 
 **一句话记忆**：Weevely 是一款**带密码认证、加密通信、30+ 后渗透模块**的 PHP Web shell 生成与管理工具。它不是“上传就能连”的一句话木马——连接时必须提供生成时设定的密码，流量经过混淆加密，且客户端可以按需动态加载 `:file_upload`、`:backdoor_reversetcp`、`:audit_phpconf` 等模块。定位是**后渗透阶段的远程控制台**，不是初始打点工具。
